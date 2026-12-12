@@ -1,4 +1,4 @@
-# Windows Clash - 12月5日20.9M/S|免费Singbox节点/V2ray节点/SSR节点/Shadowrocket节点/Clash节点节点推荐，V2ray梯子购买推荐  更新时间 2026-12-05 10:10:00
+# Windows Clash - 12月12日22M/S|免费Clash节点/Shadowrocket节点/SSR节点/V2ray节点/Singbox节点节点推荐，V2ray梯子购买推荐  更新时间 2026-12-12 10:26:30
 所有免费clash节点都爬取自网络，请勿用于非法用途 。节点地址：<a href="https://windowsclashnode.github.io" target="_blank">点击跳转</a>
 
 ## clash使用教程：
@@ -9,23 +9,23 @@
 
 ### 免费Clash节点订阅链接
 
-- https://windowsclashnode.github.io/uploads/2026/12/0-20261205.yaml
-- https://windowsclashnode.github.io/uploads/2026/12/1-20261205.yaml
-- https://windowsclashnode.github.io/uploads/2026/12/2-20261205.yaml
-- https://windowsclashnode.github.io/uploads/2026/12/3-20261205.yaml
-- https://windowsclashnode.github.io/uploads/2026/12/4-20261205.yaml
+- https://windowsclashnode.github.io/uploads/2026/12/0-20261212.yaml
+- https://windowsclashnode.github.io/uploads/2026/12/1-20261212.yaml
+- https://windowsclashnode.github.io/uploads/2026/12/2-20261212.yaml
+- https://windowsclashnode.github.io/uploads/2026/12/3-20261212.yaml
+- https://windowsclashnode.github.io/uploads/2026/12/4-20261212.yaml
 
 ### 免费V2ray节点订阅链接
 
-- https://windowsclashnode.github.io/uploads/2026/12/0-20261205.txt
-- https://windowsclashnode.github.io/uploads/2026/12/1-20261205.txt
-- https://windowsclashnode.github.io/uploads/2026/12/2-20261205.txt
-- https://windowsclashnode.github.io/uploads/2026/12/3-20261205.txt
-- https://windowsclashnode.github.io/uploads/2026/12/4-20261205.txt
+- https://windowsclashnode.github.io/uploads/2026/12/0-20261212.txt
+- https://windowsclashnode.github.io/uploads/2026/12/1-20261212.txt
+- https://windowsclashnode.github.io/uploads/2026/12/2-20261212.txt
+- https://windowsclashnode.github.io/uploads/2026/12/3-20261212.txt
+- https://windowsclashnode.github.io/uploads/2026/12/4-20261212.txt
 
 ### 免费Sing-box节点订阅链接
 
-- https://windowsclashnode.github.io/uploads/2026/12/20261205.json
+- https://windowsclashnode.github.io/uploads/2026/12/20261212.json
 
 ## 更多Clash节点订阅 ：
 
